@@ -30,7 +30,7 @@ The **Positions** column counts visible housing cavities or board pads. Some cav
 | J2 | 16 | Ribbon to auxiliary J3, manual | Communication cable |
 | [J3](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5) | 4 | Serial service port, confirmed by [photo](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/photos/serial-5215-installed-controller/1000000394.jpg) and live traffic | Computer port |
 | J4 | 3 | Power from auxiliary J4, manual | 120 V input |
-| [J5](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5) | 5 | PIC programming header, owner tracing and reported test | Function unlabeled |
+| [J5](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5) | 5 | PIC programming header, based on my tracing and bench notes | Function unlabeled |
 | [J6](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Panel-and-harnesses) | 2 | External thermostat, manual and board marking | Thermostat |
 | [J7](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Panel-and-harnesses) | 14 | Front panel buttons and lights, manual and [installed ribbon](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/photos/serial-5215-installed-controller/1000000396.jpg) | Control panel |
 | [J8](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Panel-and-harnesses) | 4 | Exhaust and feed trim knobs, manual | Both trims shown |
