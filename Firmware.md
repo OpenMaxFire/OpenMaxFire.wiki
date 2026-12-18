@@ -43,7 +43,7 @@ The two starting images are preserved. Later counts are predictions from applyin
 
 To request support, email [contact@openmaxfire.com](mailto:contact@openmaxfire.com) or [open a GitHub issue](https://github.com/OpenMaxFire/OpenMaxFire/issues/new?template=preservation_lead.yml). A [report with the model and version](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Contribute#report-unsupported-firmware) is enough to start.
 
-**3.01 and BixCheck 6.1.00** belong to a different board family. See [model identification](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Identify-your-stove), [BixCheck versions](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck) and the [archive](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Archive).
+See [model identification](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Identify-your-stove), [BixCheck versions](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck) and the [archive](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Archive).
 
 ## Sources
 
