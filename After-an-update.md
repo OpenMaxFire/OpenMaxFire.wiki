@@ -9,7 +9,7 @@
 | Only the USB port appears | The host can see the adapter | [Did the application or loader answer?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connection-problems) |
 | A loader identifies | At least part of the loader is responding | [Which loader?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders) Did any programming command follow? |
 | Stock shows E7 without E4 | The block checksum was accepted. Completion is uncertain. | [Why does byte order matter?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Stock-loader) Keep the chip for independent readback. |
-| OMF1 returns to recovery | The application might be incomplete or its stored integrity record invalid | [How does OMF1 decide to start?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) |
+| OMF-BL v1.0 returns to recovery | The application might be incomplete or its stored integrity record invalid | [How does the loader decide to start?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) |
 | An idle test ended and telemetry stopped | The disposable test deliberately leaves an idle loop | [Which test ran?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results) That spare must be restored and independently verified before reuse. |
 | Firmware reports the new version | A running program can answer identity reads | Compare the expected and stored layouts, checksum and calibration. |
 | No loader or application can be identified | Wrong port, speed, timing, power problems and lost code are all possible | Preserve the evidence. A qualified technician can examine the chip independently. J3 needs a working resident loader. |

@@ -26,11 +26,11 @@ The old computer tool reversed the two bytes of each word. Adding the bytes give
 
 The corrected byte order worked in five simulated transfers covering upgrades to 2.06, 2.70 and 2.71. Each matched all 8,192 program words and left all 256 EEPROM bytes unchanged. The archived physical sessions never tested the corrected frames. The ten recorded exits without a write are separate [bench results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results).
 
-The **[OpenMaxFire Bootloader](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)** addresses two problems from early testing. It allows more time to connect at startup and supports a fresh transfer after an interruption, even if the main stove program can no longer start.
+**[OMF-BL v1.0](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)** addresses two problems from early testing. It allows more time to connect at startup and supports a fresh transfer after an interruption, even if the main stove program can no longer start.
 
 ## What happens if a transfer stops?
 
-Stock has no final check of the whole application. In a simulated 2.02 → 2.06 update interrupted after 1,024 words, the loader jumped into a mixed application with 932 changed words. That observation ends at entry. It says nothing about whether the stove could operate. [OMF1](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) stayed in recovery at the same point.
+Stock has no final check of the whole application. In a simulated 2.02 → 2.06 update interrupted after 1,024 words, the loader jumped into a mixed application with 932 changed words. That observation ends at entry. It says nothing about whether the stove could operate. [OMF-BL v1.0](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) stayed in recovery at the same point.
 
 ## Sources
 
@@ -42,4 +42,4 @@ Stock has no final check of the whole application. In a simulated 2.02 → 2.06 
 
 ---
 
-[All guides](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Home)  /  **Bootloaders**  /  Previous • [Compare loaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders)  /  Next • [OpenMaxFire v1](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)
+[All guides](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Home)  /  **Bootloaders**  /  Previous • [Compare loaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders)  /  Next • [OMF-BL v1.0](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)

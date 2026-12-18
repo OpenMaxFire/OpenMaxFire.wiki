@@ -66,7 +66,7 @@ For example, the 2.06 input recording went from `CR02=12` to `32` when the door 
 
 ## Recognize a bootloader recording
 
-Both [bootloaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders) use binary messages at 9,600 baud. Stock identification shows a single reply byte `EB` after `EA`. An idle OMF1 v1 identification reply is `B1 49 FF FF`. These are hexadecimal byte values. Two printed letters `EB` have a different encoding. Silence alone cannot identify a loader. See [connection problems](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connection-problems).
+Both [bootloaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders) use binary messages at 9,600 baud. Stock identification shows a single reply byte `EB` after `EA`. When idle, OMF-BL v1.0 replies to identification requests with `B1 49 FF FF`. These are hexadecimal byte values. Two printed letters `EB` have a different encoding. Silence alone cannot identify a loader. See [connection problems](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connection-problems).
 
 ## Sources
 
@@ -75,7 +75,7 @@ Both [bootloaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders) 
 - [Register map and hardware observations](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/protocol/register-map.md)
 - [2.06 input and cooldown session](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/research/live/2026-08-30-fw206-compatibility/live-qualification/README.md)
 - [Response parser](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/src/openmaxfire/protocol.py) and [profile matching](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/src/openmaxfire/profiles.py)
-- [Stock identification](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/reverse-engineering/bixcheck-downloader-protocol.md) and [OMF1 replies](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/firmware/openmaxfire/README.md)
+- [Stock identification](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/reverse-engineering/bixcheck-downloader-protocol.md) and [OMF-BL v1.0 replies](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/firmware/openmaxfire/README.md)
 
 ---
 

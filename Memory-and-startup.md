@@ -12,7 +12,7 @@ The PIC has 8,192 program words of 14 bits each. Addresses below are hexadecimal
 0000–0003      4  Reset instructions that jump to the loader
 0004–1E7F  7,804  Application body, including the interrupt entry
                   ┌─ 384 words reserved at the top of memory ─┐
-1E80–1E83      4  │ Stock words or OMF1 validity record       │
+1E80–1E83      4  │ Stock data or OMF-BL v1.0 validity record │
 1E84–1E87      4  │ Application's first four instructions     │
 1E88–1FFF    376  │ Room for the resident bootloader          │
                   └───────────────────────────────────────────┘
@@ -26,7 +26,7 @@ The update file treats the application's first four words as addresses `0000–0
 | --- | --- |
 | Reset | Begins at `0000` and jumps to the loader at `1E88`. |
 | Stock loader | Listens briefly on J3. With no update request it continues to the application, even if a previous transfer stopped partway. |
-| [OpenMaxFire Bootloader v1](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) | Checks the complete application before starting its update window. A missing or incorrect integrity record keeps it in recovery. |
+| [OMF-BL v1.0](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) | Checks the complete application before starting its update window. A missing or incorrect integrity record keeps it in recovery. |
 | Handoff | Runs the four moved words. They jump to `1800` for 2.02, 2.06 and 2.70, or `1825` for 2.71. |
 
 ## Where are my settings?
@@ -40,7 +40,7 @@ See [firmware versions](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware
 - [Original PICkit reads and program map](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/reverse-engineering/bootloader.md)
 - [Application versions and EEPROM](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/reverse-engineering/firmware-comparison.md)
 - [Operating states in RAM](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/reverse-engineering/operating-state-machine.md)
-- [OMF1 startup and entry points](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/firmware/openmaxfire/README.md)
+- [OMF-BL v1.0 startup and entry points](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/firmware/openmaxfire/README.md)
 
 ---
 

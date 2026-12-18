@@ -3,7 +3,7 @@
 - [What plugs in where?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connector-directory)
 - [Flashing lights](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Fault-lights)
 - [Troubleshooting](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Troubleshooting)
-- **[OpenMaxFire Bootloader](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)**
+- **[Bootloader · OMF-BL v1.0](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)**
 - [Maintenance](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Maintenance)
 - [Owner manual](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/manuals/7346103.pdf)
 
