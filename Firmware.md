@@ -13,6 +13,8 @@ For a saved OpenMaxFire session, find the firmware, build and data format under 
 
 The loader listens at 9,600 even when the application runs at 19,200. [Identify the port](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5) before investigating a [connection problem](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connection-problems).
 
+**Where does the [OpenMaxFire Bootloader](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) fit?** OMF1 starts before any of these four programs. The version you see in a stove report identifies the main program. It cannot tell you which bootloader started it. [Compare stock and OMF1](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders).
+
 ## Read a saved exchange
 
 | Example reply | Meaning |

@@ -3,6 +3,7 @@
 - [What plugs in where?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connector-directory)
 - [Flashing lights](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Fault-lights)
 - [Troubleshooting](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Troubleshooting)
+- **[OpenMaxFire Bootloader](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1)**
 - [Maintenance](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Maintenance)
 - [Owner manual](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/manuals/7346103.pdf)
 
@@ -15,7 +16,7 @@
 - [Firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware) · [BixCheck](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck)
 - [Settings formats](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Data-formats)
 - [Telemetry](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Signals) · [Checkout](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Checkout)
-- [Bootloaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders)
+- [Compare bootloaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders)
 
 **OpenMaxFire**
 
