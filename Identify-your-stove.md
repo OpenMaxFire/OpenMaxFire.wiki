@@ -6,7 +6,7 @@
 
 | Record | What it identifies | Example from the project stove |
 | --- | --- | --- |
-| [Appliance nameplate](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/photos/nameplate-serial-5215.png) | The heater itself | Serial **5215**, year **2005**. I identify mine as a 115. |
+| [Appliance nameplate](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/photos/nameplate-serial-5215.png) | The heater itself | Serial **5215**, year **2005**. Reported model **115**. |
 | [Board marking](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/photos/serial-5215-bare-controller/component-side-full.jpg) | The installed controller design | **9067-0604** with a **PIC16F877A** processor |
 | Controller memory | Information stored on the chip when read | Serial **2060** with firmware **2.02** in the original recording |
 
