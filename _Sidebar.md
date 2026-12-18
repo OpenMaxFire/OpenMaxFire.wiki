@@ -1,0 +1,26 @@
+**[MaxFire 110 / 115](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Home)**
+
+- [What plugs in where?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connector-directory)
+- [Flashing lights](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Fault-lights)
+- [Troubleshooting](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Troubleshooting)
+- [Maintenance](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Maintenance)
+- [Owner manual](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/manuals/7346103.pdf)
+
+**Stove and controller**
+
+- [Identify your stove](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Identify-your-stove)
+- [Panel controls](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Using-the-panel)
+- [Main board](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Main-board) · [Small board](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Auxiliary-board)
+- [J3 and J5](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5)
+- [Firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware) · [BixCheck](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck)
+- [Settings formats](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Data-formats)
+- [Telemetry](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Signals) · [Checkout](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Checkout)
+- [Bootloaders](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bootloaders)
+
+**OpenMaxFire**
+
+- [Use the app](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Getting-started)
+- [Terminal](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Command-line) · [Python](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Python-API)
+- [Bench results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results)
+- [Manuals and downloads](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Archive)
+- [Glossary](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Glossary) · [All guides](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Home#browse-the-guides)
