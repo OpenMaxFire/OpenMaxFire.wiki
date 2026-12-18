@@ -4,6 +4,8 @@
 
 > **The smaller [auxiliary board](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Auxiliary-board) repeats both numbers.** Its J3 carries the ribbon between boards. Its J5 serves a **120 V igniter**. Never attach a computer cable or programmer there. Let shutdown finish, cool and unplug before access.
 
+> **Modifications are at your own risk.** To the extent permitted by law, OpenMaxFire is not responsible or liable for stove damage, a bricked controller, malfunctions, fire, injury or property damage caused by tampering or modifications. [Read the safety guidance](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md).
+
 | What you want to identify | Where to look |
 | --- | --- |
 | BixCheck or OpenMaxFire service connection | [Main J3 close-up](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/photos/serial-5215-installed-controller/1000000394.jpg), behind the trim knobs |

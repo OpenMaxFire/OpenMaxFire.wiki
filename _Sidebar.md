@@ -23,4 +23,5 @@
 - [Terminal](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Command-line) · [Python](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Python-API)
 - [Bench results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results)
 - [Manuals and downloads](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Archive)
+- [Report unsupported firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Contribute#report-unsupported-firmware)
 - [Glossary](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Glossary) · [All guides](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Home#browse-the-guides)
