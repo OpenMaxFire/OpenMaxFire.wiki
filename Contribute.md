@@ -39,7 +39,7 @@ Use existing photos or recordings. Do not energize a loose board, create a fault
 
 Keep the original privately. Share a copy stripped of owner details, location metadata, usernames, serial numbers and local paths. A complete EEPROM image may include a controller identity. Describe proprietary files and their origin before sharing copies publicly.
 
-[Evidence labels](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Evidence) · [Unresolved research](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/STATUS.md) · [Preservation rules](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/README.md)
+[Evidence labels](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Evidence) · [Unresolved research](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/STATUS.md) · [Preservation rules](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/README.md)
 
 ---
 

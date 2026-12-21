@@ -2,6 +2,8 @@
 
 **Read the [data format](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Data-formats) before interpreting an address.** On MaxFire 110/115 firmware 2.02, `A40` holds the level 1 ash increment for Fuel A. On 2.06, 2.70 and 2.71 it holds the level 1 fan setting for Fuel A. Copying a number to the same address can change its meaning.
 
+[Why some entries have no measured effect](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/research-record/settings-lab.md#the-eleven-exceptions) · [What a downgrade can lose](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Settings-conversion)
+
 ## How to read the map
 
 The first `A` means an EEPROM location. The next two characters are a hexadecimal address from `00` through `FF`. Fuel A and Fuel B are two separate groups of settings called banks. They have their own values for all eight heat levels. Choosing a bank to inspect leaves the fuel switch alone.
@@ -20,8 +22,8 @@ Each range includes both ends. The first address in each eight-value row is leve
 ## What changed?
 
 - **04** has 29 settings per bank. PIC instruction traces identify the locations. The safe operating ranges and a matching BixCheck editor remain unknown. Locations A6A–AFF are unassigned in this map.
-- **05** adds igniter timing, ash dump controls and convection temperature points. Of 71 named settings, 70 support simulator edits. The remaining entry, Fuel B thermostat at A9A, reads `FF` on the archived 2.06 controller. Its function is unresolved, so OpenMaxFire preserves it.
-- **07** includes thermostat levels at A6A and A9A, lean-burn values at A6B–A6D and A9B–A9D, and two flags per bank. At A6E and A9E, bit 0 selects trim mode and bit 1 controls the disable-auto-restart option. The other six bits stay intact. Sharing those two bytes lets 82 settings fit in 80 bytes.
+- **05** adds igniter timing, ash dump controls and convection temperature points. Of 71 named settings, 70 support simulator edits. The remaining entry, Fuel B thermostat at A9A, reads `FF` on the archived 2.06 controller. It is the last checksum input. The [firmware study](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/settings-map.md#format-05-thermostat-interpretation) found no operating lookup or requirement that it contain FF. The 07 thermostat at the same address is active.
+- **07** includes thermostat levels at A6A and A9A, lean-burn values at A6B–A6D and A9B–A9D, and two flags per bank. At A6E and A9E, bit 0 selects trim mode and bit 1 stores the disable-auto-restart option. **Do not rely on it to prevent restart.** It had no effect at the two tested restart decisions. The other six bits stay intact. Sharing those two bytes lets 82 settings fit in 80 bytes.
 
 ## What else is in a backup?
 

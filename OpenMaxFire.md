@@ -2,6 +2,8 @@
 
 **Try the everyday controls in the simulator or replay a recorded session to study a real problem without connecting a stove.** The desktop, browser and terminal apps in version 0.14.0 share the same Python library. Connected stove access in these apps is read-only.
 
+[How the simulator works](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Using-the-simulator) · [Later development builds](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Development-versions) · [Desktop and browser comparison](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/research-record/preview-12.md)
+
 [Get the app](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Getting-started) · [Find a BixCheck feature](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck) · [Use the terminal](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Command-line)
 
 **Interested in firmware updates?** [OMF-BL v1.0](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) is the experimental OpenMaxFire bootloader for recovery after interrupted updates. You can [try the recovery demo](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1#try-it-without-a-stove) without installing anything on your stove. The service app works with the original bootloader.

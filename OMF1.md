@@ -1,5 +1,8 @@
 # OpenMaxFire Bootloader (OMF-BL v1.0)
 
+> [!CAUTION]
+> **Stove safety and release of claims.** Connecting to or changing a pellet stove can cause fire, carbon monoxide poisoning, electric shock, serious injury, death, or property damage. Read the [safety guidance](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md) and [release of claims](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/RELEASE_TERMS.md) before using OpenMaxFire software, firmware, or bootloaders with a stove.
+
 **If a firmware update stops halfway through, OMF-BL v1.0 lets the computer start the transfer again.** This prototype is for the Bixby MaxFire 110 and 115. The offline demo shows how recovery works without connecting a stove.
 
 [Why change the bootloader?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1#why-change-the-bootloader) · [How recovery works](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1#what-if-the-power-goes-out) · [Try the demo](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1#try-it-without-a-stove) · [Test results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1#how-far-did-the-tests-get)
@@ -31,12 +34,11 @@ In a [simulated update from 2.02 to 2.06](https://github.com/OpenMaxFire/OpenMax
 
 ## Can I install it today?
 
-**Keep the factory loader for everyday use.** The [bench notes](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results) report successful entry into OMF-BL v1.0 on one board. A complete J3 update, independent readback and successful restart still need verification on hardware. The current OpenMaxFire app has no firmware installer.
+**Keep the factory loader for everyday use.** In the [later v1.0 series](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/qualification.md#custom-loader-and-programmer-evidence), all five J3 operations stored the intended program. Three passed complete image and cold checks. The public 0.14.0 app has no firmware installer.
 
 - **First installation or repair** requires an external programmer such as a PICkit. The [published HEX file](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/firmware/openmaxfire/README.md) contains just part of the chip. **Do not program it as a complete image.**
 - **Later updates** depend on a working bootloader already on the chip. OMF-BL v1.0 listens through [J3](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5) at startup. It cannot take over while the stove is running. Never interrupt operation or cooldown to attempt an update.
 
-> **Modifications are at your own risk.** To the extent permitted by law, OpenMaxFire is not responsible or liable for stove damage, a bricked controller, malfunctions, fire, injury or property damage caused by tampering or modifications. [Read the safety guidance](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md).
 
 ## Try it without a stove
 

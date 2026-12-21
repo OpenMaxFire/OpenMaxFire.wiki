@@ -5,6 +5,7 @@
 ## At the stove
 
 - [Model 115 owner manual, 2020866 Rev. A](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/manuals/7346103.pdf) · [Readable summary](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/manuals/maxfire-owner-manual-2020866-rev-a.md). Use the printed page numbers for fault charts on pp. 29–30 and wiring Figure 37 on p. 31. The PDF includes two front pages.
+- [Factory repair-kit instructions](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/manuals/maxfire-repair-kit-instructions.md) · Full packet and standalone igniter sheets, including drawing `4000436` Rev. C for kit `4000080`.
 - [Installed photographs](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/hardware/installed-controller-photographs.md) · [Controller front and back](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/hardware/bare-controller-photographs.md) · [Photo and connector lookup](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connector-directory).
 - [Related 9067-0404 drawing](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/diagrams/maxfire-mother-board-pinout.jpg). The photographed board is 9067-0604. See [differences and unknowns](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Main-board).
 - [BixCheck service manual](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/preservation/original/manuals/1394047.pdf) · [Which features correspond to which version?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck)

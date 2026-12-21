@@ -1,10 +1,12 @@
 # Can OMF-BL v1.0 run custom firmware?
 
+> [!CAUTION]
+> **Stove safety and release of claims.** Connecting to or changing a pellet stove can cause fire, carbon monoxide poisoning, electric shock, serious injury, death, or property damage. Read the [safety guidance](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md) and [release of claims](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/RELEASE_TERMS.md) before using OpenMaxFire software, firmware, or bootloaders with a stove.
+
 **Yes, in the emulator.** The prototype bootloader for the MaxFire 110/115 has no list of permitted firmware versions. A custom program can pass its checks, start and then hang. A successful update tells you that the program matches the supplied checksum. It cannot tell you who wrote the code or whether it will control the stove correctly.
 
-**OMF-CFW v1.0** is the name reserved for OpenMaxFire’s planned stove control firmware. No release is available. This name excludes third-party programs and [patches to stock firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Patches-and-recovery).
+**OMF-CFW** names the custom application. Earlier plans reserved the name for a future controller program. The later private v1.2 preview is based on 2.71 and runs with OMF-BL v1.2. Its [two matching J5 readbacks](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/app/preview-bench-20261220.md#two-installs-of-the-same-custom-application) establish storage on the spare. Automatic reconnection failed both times. Neither trial tested this application on v1.0. See the [patch and loader history](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/custom-firmware.md). No public custom application is available.
 
-> **Modifications are at your own risk.** To the extent permitted by law, OpenMaxFire is not responsible or liable for stove damage, a bricked controller, malfunctions, fire, injury or property damage caused by tampering or modifications. [Read the safety guidance](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md).
 
 ## What does each layer check?
 

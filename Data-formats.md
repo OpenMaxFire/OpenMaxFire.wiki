@@ -2,6 +2,8 @@
 
 **Compare the format the firmware expects with the format stored on the controller.** The MaxFire 110 and 115 store settings in 256 bytes of memory called EEPROM. The *data format* tells the firmware [where each setting lives](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Settings-map). The saved bytes survive a power cycle.
 
+[Where did my 24 settings go?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Settings-conversion) · [Which tool performs conversion?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Upgrades-and-migration#where-conversion-happens)
+
 | Firmware | Expected format | Paired BixCheck | Named fuel settings | Checksum covers |
 | --- | --- | --- | ---: | --- |
 | 2.02 | 04 | No confirmed match | 58 | A02–A69 |
@@ -10,6 +12,8 @@
 | 2.71 | 07 | 5.5.01 | 82 | A02–AFF |
 
 These pairings cover the recovered PIC16F877A [firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware). Other releases exist. If yours is missing, [report it by email or GitHub issue](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Contribute#report-unsupported-firmware) before choosing a settings layout.
+
+The [EEPROM guide](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/settings-map.md) accounts for all 293 named entries, including eleven with limited or unobserved effects. Look up a setting [by name](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/field-crosswalk.csv) or [by address](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/address-crosswalk.csv). The 2.06 editor leaves one of its 71 entries read-only.
 
 ## Read a pair of answers
 

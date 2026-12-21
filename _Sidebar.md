@@ -1,5 +1,8 @@
 **[MaxFire 110 / 115](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Home)**
 
+> [!CAUTION]
+> [Stove safety](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md) · [Release of claims](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/RELEASE_TERMS.md)
+
 - [What plugs in where?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Connector-directory)
 - [Flashing lights](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Fault-lights)
 - [Troubleshooting](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Troubleshooting)
@@ -22,6 +25,10 @@
 
 - [Use the app](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Getting-started)
 - [Terminal](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Command-line) · [Python](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Python-API)
+- [What has been tested?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Test-results)
+- [Update messages](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Update-results) · [Backups](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware-files)
+- [Settings conversion](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Settings-conversion)
+- [Versions](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Development-versions) · [Simulator](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Using-the-simulator)
 - [Bench results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results)
 - [Manuals and downloads](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Archive)
 - [Report unsupported firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Contribute#report-unsupported-firmware)

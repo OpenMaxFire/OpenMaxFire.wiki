@@ -2,7 +2,9 @@
 
 A **bootloader** is the first program to run when the controller powers up. It can accept an update or start the main program that runs the stove. The [OpenMaxFire Bootloader (OMF-BL v1.0)](https://github.com/OpenMaxFire/OpenMaxFire/wiki/OMF1) adds a way to retry an interrupted update.
 
-**Do I need to change mine?** Keep the stock loader for everyday use. You can use OpenMaxFire for monitoring and diagnostics without replacing it. OMF-BL v1.0 is a prototype for MaxFire 110/115 controllers with the PIC16F877A. A complete J3 update and restart have yet to be verified on hardware for either path.
+[What changed after v1.0?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Development-versions) · [Which files preserve the bootloader?](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware-files)
+
+**Do I need to change mine?** Keep the stock loader for everyday use. You can use OpenMaxFire for monitoring and diagnostics without replacing it. OMF-BL v1.0 is a prototype for MaxFire 110/115 controllers with the PIC16F877A. The [physical trials](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/qualification.md) include completed transfers on each path. The public app has no firmware installer.
 
 > **Modifications are at your own risk.** To the extent permitted by law, OpenMaxFire is not responsible or liable for stove damage, a bricked controller, malfunctions, fire, injury or property damage caused by tampering or modifications. [Read the safety guidance](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/SAFETY.md).
 
@@ -23,7 +25,7 @@ Both time windows are estimates for a 10 MHz controller. The [side-by-side test]
 
 **Installing or repairing the loader** reaches the code that makes serial recovery possible. This is external programmer work, such as a PICkit using the board's J5 programming connection. **Updating the application** uses J3 and depends on a working loader already present on the PIC. Neither J3 protocol installs OMF-BL v1.0 over the stock loader.
 
-A later bench report describes about one successful entry into the stock bootloader and two into OMF-BL v1.0 through J3. These estimates are separate from the earlier recorded sessions. Entry confirms a reply from the loader. A complete write, independent readback and restart remain unverified. See [bench results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results) and [J3 and J5](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5).
+An undated report estimated one stock entry and two OMF-BL v1.0 entries. Those observations establish only that the loader replied. The later [bench results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results) include saved readbacks and restart checks. With [OMF-BL v1.1 and v1.2](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/preservation/custom-firmware.md), J3 can also export program memory. Settings need a separate read. Configuration and user IDs still require a full external capture.
 
 ## Which file do I have?
 

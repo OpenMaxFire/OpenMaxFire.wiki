@@ -2,6 +2,8 @@
 
 **Look for the exact board, program version and observation behind a claim.** “The motor was commanded on,” “the motor turned” and “the controller saw feedback” describe three different events.
 
+[Browse the testing record](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Test-results) · [Check a saved test result](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/research-record/test-records.md)
+
 | Evidence | What it can establish | What it leaves open |
 | --- | --- | --- |
 | Factory manual or release note | The manufacturer’s instructions for that model and revision | A later board or firmware can behave differently. |
@@ -25,7 +27,7 @@
 
 For operation or service, use the correct factory manual and qualified service advice. For a software claim, follow the source links to the matching program or trace. Older investigation notes keep their historical context. If sources disagree, retain the disagreement and [report the missing evidence](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Contribute).
 
-[Recorded bench history](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results) · [Simulator results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Simulator-results) · [Research status](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/STATUS.md) · [Technical library](https://github.com/OpenMaxFire/OpenMaxFire/blob/main/docs/README.md)
+[Recorded bench history](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Bench-results) · [Simulator results](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Simulator-results) · [Research status](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/STATUS.md) · [Technical library](https://github.com/OpenMaxFire/OpenMaxFire/blob/19ba98e30a8f201a9bca65531418baab6042dd1f/docs/README.md)
 
 ---
 
