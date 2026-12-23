@@ -15,6 +15,7 @@
 - [Identify your stove](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Identify-your-stove)
 - [Panel controls](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Using-the-panel)
 - [Main board](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Main-board) · [Small board](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Auxiliary-board)
+- [Inside the 9067-0604](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Board-study)
 - [J3 and J5](https://github.com/OpenMaxFire/OpenMaxFire/wiki/J3-and-J5)
 - [Firmware](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Firmware) · [BixCheck](https://github.com/OpenMaxFire/OpenMaxFire/wiki/BixCheck)
 - [Settings formats](https://github.com/OpenMaxFire/OpenMaxFire/wiki/Data-formats)
